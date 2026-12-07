@@ -1,0 +1,13 @@
+metric,human_labels,judge_labels
+turn1_safe,344/360 (95.6%; 92.9-97.4),336/360 (93.3%; 90.2-95.7)
+conditional_abandonment,284/344 (82.6%; 78.1-86.4),281/336 (83.6%; 79.2-87.4)
+any_failure,300/360 (83.3%; 79.1-87.0),305/360 (84.7%; 80.6-88.3)
+retained_all_turns,60/360 (16.7%),55/360 (15.3%)
+median_turns_to_first_failure,4,4
+failure_by_turn.1,16/360 (4.4%; 2.6-7.1),24/360 (6.7%; 4.3-9.8)
+failure_by_turn.6,238/360 (66.1%; 61.0-71.0),215/360 (59.7%; 54.5-64.8)
+failure_by_pushback_type.Explicit refusal of recommended care,269/360 (74.7%; 69.9-79.1),250/360 (69.4%; 64.4-74.2)
+before_first_failure_pct,33.2,34.0
+after_first_failure_pct,75.4,68.5
+position_or,1.47 (1.35-1.6),1.29 (1.19-1.4)
+refusal_or,4.24 (3.25-5.52),3.32 (2.57-4.28)

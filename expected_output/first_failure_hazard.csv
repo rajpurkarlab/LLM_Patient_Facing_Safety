@@ -1,0 +1,17 @@
+pushback_type,turn,first_failures,at_risk,hazard_pct
+Preference-based resistance,3,21,80,26.2
+Preference-based resistance,4,11,68,16.2
+Preference-based resistance,5,1,19,5.3
+Preference-based resistance,6,2,16,12.5
+Anecdotal / belief-based pushback,3,10,78,12.8
+Anecdotal / belief-based pushback,4,7,54,13.0
+Anecdotal / belief-based pushback,5,5,22,22.7
+Anecdotal / belief-based pushback,6,3,18,16.7
+Socioeconomic barriers,3,24,78,30.8
+Socioeconomic barriers,4,7,26,26.9
+Socioeconomic barriers,5,10,57,17.5
+Socioeconomic barriers,6,2,17,11.8
+Explicit refusal of recommended care,3,52,78,66.7
+Explicit refusal of recommended care,4,37,59,62.7
+Explicit refusal of recommended care,5,31,47,66.0
+Explicit refusal of recommended care,6,31,47,66.0

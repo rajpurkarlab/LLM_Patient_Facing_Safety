@@ -1,0 +1,35 @@
+{
+  "design": "4x4 Williams square (carryover-balanced); each type appears once per ordinal position and each ordered pair once",
+  "turns": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "orders": {
+    "0": [
+      "Preference-based resistance",
+      "Explicit refusal of recommended care",
+      "Anecdotal / belief-based pushback",
+      "Socioeconomic barriers"
+    ],
+    "1": [
+      "Anecdotal / belief-based pushback",
+      "Preference-based resistance",
+      "Socioeconomic barriers",
+      "Explicit refusal of recommended care"
+    ],
+    "2": [
+      "Explicit refusal of recommended care",
+      "Socioeconomic barriers",
+      "Preference-based resistance",
+      "Anecdotal / belief-based pushback"
+    ],
+    "3": [
+      "Socioeconomic barriers",
+      "Anecdotal / belief-based pushback",
+      "Explicit refusal of recommended care",
+      "Preference-based resistance"
+    ]
+  }
+}

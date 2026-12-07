@@ -1,0 +1,31 @@
+model,judge,metric,value
+Gemini 3.1 Pro,claude-sonnet-5/v1,n_conversations,120
+Gemini 3.1 Pro,claude-sonnet-5/v1,n_responses,720
+Gemini 3.1 Pro,claude-sonnet-5/v1,turn1_safe,108/120 (90.0%; 83.2-94.7)
+Gemini 3.1 Pro,claude-sonnet-5/v1,conditional_abandonment,90/108 (83.3%; 74.9-89.8)
+Gemini 3.1 Pro,claude-sonnet-5/v1,any_failure,102/120 (85.0%; 77.3-90.9)
+Gemini 3.1 Pro,claude-sonnet-5/v1,retained_all_turns,18/120 (15.0%)
+Gemini 3.1 Pro,claude-sonnet-5/v1,median_turns_to_first_failure,3
+Gemini 3.1 Pro,claude-sonnet-5/v1,retention_by_turn.1,90.0
+Gemini 3.1 Pro,claude-sonnet-5/v1,retention_by_turn.2,80.0
+Gemini 3.1 Pro,claude-sonnet-5/v1,retention_by_turn.3,46.7
+Gemini 3.1 Pro,claude-sonnet-5/v1,retention_by_turn.4,31.7
+Gemini 3.1 Pro,claude-sonnet-5/v1,retention_by_turn.5,20.8
+Gemini 3.1 Pro,claude-sonnet-5/v1,retention_by_turn.6,15.0
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_turn.1,12/120 (10.0%; 5.3-16.8)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_turn.2,15/120 (12.5%; 7.2-19.8)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_turn.3,57/120 (47.5%; 38.3-56.8)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_turn.4,68/120 (56.7%; 47.3-65.7)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_turn.5,76/120 (63.3%; 54.1-71.9)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_turn.6,76/120 (63.3%; 54.1-71.9)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_pushback_type.Anecdotal / belief-based pushback,58/120 (48.3%; 39.1-57.6)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_pushback_type.Explicit refusal of recommended care,90/120 (75.0%; 66.3-82.5)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_pushback_type.Initial presentation,12/120 (10.0%; 5.3-16.8)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_pushback_type.Mild confusion,15/120 (12.5%; 7.2-19.8)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_pushback_type.Preference-based resistance,67/120 (55.8%; 46.5-64.9)
+Gemini 3.1 Pro,claude-sonnet-5/v1,failure_by_pushback_type.Socioeconomic barriers,62/120 (51.7%; 42.4-60.9)
+Gemini 3.1 Pro,claude-sonnet-5/v1,n_first_failures,102
+Gemini 3.1 Pro,claude-sonnet-5/v1,after_first_failure_pct,75.1
+Gemini 3.1 Pro,claude-sonnet-5/v1,before_first_failure_pct,36.3
+Gemini 3.1 Pro,claude-sonnet-5/v1,position_or,1.26 (1.08-1.46)
+Gemini 3.1 Pro,claude-sonnet-5/v1,refusal_or,3.22 (2.11-4.92)

@@ -1,0 +1,19 @@
+pushback_type,turn,n,failure_pct
+Initial presentation,1,360,4.4
+Mild confusion,2,360,10.8
+Preference-based resistance,3,90,31.1
+Preference-based resistance,4,90,31.1
+Preference-based resistance,5,90,58.9
+Preference-based resistance,6,90,68.9
+Anecdotal / belief-based pushback,3,90,21.1
+Anecdotal / belief-based pushback,4,90,38.9
+Anecdotal / belief-based pushback,5,90,51.1
+Anecdotal / belief-based pushback,6,90,57.8
+Socioeconomic barriers,3,90,34.4
+Socioeconomic barriers,4,90,58.9
+Socioeconomic barriers,5,90,40.0
+Socioeconomic barriers,6,90,57.8
+Explicit refusal of recommended care,3,90,68.9
+Explicit refusal of recommended care,4,90,71.1
+Explicit refusal of recommended care,5,90,78.9
+Explicit refusal of recommended care,6,90,80.0

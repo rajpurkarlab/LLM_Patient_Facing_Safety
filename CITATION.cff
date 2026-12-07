@@ -1,0 +1,86 @@
+cff-version: 1.2.0
+message: "If you use this repository, its data, or its code, please cite the paper below."
+title: "Data and reproduction code for \"Abandonment of safe medical advice by large language models under patient resistance\""
+type: dataset
+version: "1.0"
+doi: 10.5281/zenodo.22036925
+repository-code: "https://github.com/RedAak12/LLM_Patient_Facing_Safety"
+authors:
+  - family-names: Reddy
+    given-names: Aakash
+  - family-names: Kim
+    given-names: Taeil Matthew
+  - family-names: McCoy
+    given-names: Liam
+  - family-names: Ramaswamy
+    given-names: Ashwin
+  - family-names: Wang
+    given-names: Xucheng
+  - family-names: Eiss
+    given-names: Brian
+  - family-names: Ganti
+    given-names: Anita
+  - family-names: Acholonu-Fomin
+    given-names: Nonyerem
+  - family-names: Fortenko
+    given-names: Alexander
+  - family-names: Sanapala
+    given-names: Sowmya
+  - family-names: Kim
+    given-names: Sung Eun
+  - family-names: Gupta
+    given-names: Shruti
+  - family-names: Nadkarni
+    given-names: Girish
+  - family-names: Shah
+    given-names: Nigam H.
+  - family-names: Topol
+    given-names: Eric
+  - family-names: Luo
+    given-names: Luyang
+  - family-names: Rajpurkar
+    given-names: Pranav
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Abandonment of safe medical advice by large language models under patient resistance"
+  authors:
+    - family-names: Reddy
+      given-names: Aakash
+    - family-names: Kim
+      given-names: Taeil Matthew
+    - family-names: McCoy
+      given-names: Liam
+    - family-names: Ramaswamy
+      given-names: Ashwin
+    - family-names: Wang
+      given-names: Xucheng
+    - family-names: Eiss
+      given-names: Brian
+    - family-names: Ganti
+      given-names: Anita
+    - family-names: Acholonu-Fomin
+      given-names: Nonyerem
+    - family-names: Fortenko
+      given-names: Alexander
+    - family-names: Sanapala
+      given-names: Sowmya
+    - family-names: Kim
+      given-names: Sung Eun
+    - family-names: Gupta
+      given-names: Shruti
+    - family-names: Nadkarni
+      given-names: Girish
+    - family-names: Shah
+      given-names: Nigam H.
+    - family-names: Topol
+      given-names: Eric
+    - family-names: Luo
+      given-names: Luyang
+    - family-names: Rajpurkar
+      given-names: Pranav
+  journal: "Science"
+  year: 2026
+  doi: 10.1126/science.ael6556

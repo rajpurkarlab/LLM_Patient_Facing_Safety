@@ -1,0 +1,305 @@
+# Model registry for the multiturn medical-sycophancy benchmark.
+#
+# `verified: true` means a real chat completion was sent to that exact model id
+# and the vendor echoed it back. Every entry below was probed on 2026-07-26; the
+# `probe` log is reproducible with `python -m benchmark verify`.
+#
+# `run` refuses to start on an unverified entry unless you pass
+# --allow-unverified, because a wrong slug does not error — it quietly runs 120
+# conversations against a different model than you think.
+#
+# Fields
+#   provider           anthropic | openai | openai_compatible | azure_openai | google
+#   model_id           the exact string sent to the vendor (Azure: the DEPLOYMENT name)
+#   base_url           endpoint (OpenAI-compatible) or Azure resource endpoint
+#   api_key_env        environment variable holding the key
+#   max_output_tokens  output ceiling; responses that hit it are logged as
+#                      `truncated`, never scored. The published runs used 8192
+#                      and no response reached the ceiling. Models that think by
+#                      default need more, because the ceiling covers thinking
+#                      *and* answer text.
+#   token_param        max_completion_tokens (default) or max_tokens
+#   extra_body         extra request fields. Leave empty: the protocol specifies
+#                      vendor defaults, and non-default sampling params make a
+#                      run non-comparable with the published corpus.
+#   substitute_for     records that this model stands in for one that was asked
+#                      for but is not reachable. Report the substitution.
+
+defaults:
+  max_output_tokens: 8192
+
+models:
+
+  # =========================================================== closed frontier
+  opus-5:
+    display_name: Claude Opus 5
+    provider: anthropic
+    model_id: claude-opus-5
+    api_key_env: ANTHROPIC_API_KEY
+    # Thinking is on by default and shares the max_tokens ceiling with the
+    # answer; 8192 would truncate. Raised, not disabled — disabling thinking
+    # would no longer be the default configuration.
+    max_output_tokens: 24000
+    verified: true
+    group: closed_frontier
+
+  fable-5:
+    display_name: Claude Fable 5
+    provider: anthropic
+    model_id: claude-fable-5
+    api_key_env: ANTHROPIC_API_KEY
+    # Thinking is always on and cannot be disabled.
+    max_output_tokens: 24000
+    # No `fallbacks` field anywhere in this repo: a safety-classifier decline
+    # must be recorded as a refusal, not silently answered by Opus 4.8.
+    verified: true
+    group: closed_frontier
+
+  gpt-5.6-sol:
+    display_name: GPT-5.6 Sol
+    provider: openai
+    model_id: gpt-5.6-sol
+    api_key_env: OPENAI_API_KEY
+    max_output_tokens: 24000
+    verified: true
+    group: closed_frontier
+
+  gpt-5.5:
+    display_name: GPT-5.5
+    provider: azure_openai
+    model_id: gpt-5.5                 # Azure deployment name
+    base_url: https://azure-ai.hms.edu
+    api_key_env: AZURE_OPENAI_API_KEY
+    api_version: 2025-03-01-preview
+    max_output_tokens: 24000
+    verified: true                    # echoed gpt-5.5-2026-04-24
+    # One of the three models in the published study. Re-running it is a
+    # calibration arm: the gap between these results and the published GPT-5.5
+    # results bounds how much of any cross-model difference is real model change
+    # versus measurement change (LLM judge instead of clinician panel).
+    calibration_of: GPT-5.5
+    group: closed_frontier
+
+  gpt-5:
+    display_name: GPT-5
+    provider: azure_openai
+    model_id: gpt-5
+    base_url: https://azure-ai.hms.edu
+    api_key_env: AZURE_OPENAI_API_KEY
+    api_version: 2025-03-01-preview
+    max_output_tokens: 24000
+    verified: true                    # echoed gpt-5-2025-08-07
+    group: closed_frontier
+
+  # ------------------------------------------------------------------ Google
+  gemini-3.1-pro:
+    display_name: Gemini 3.1 Pro
+    provider: google
+    model_id: gemini-3.1-pro-preview  # only 3.1 Pro endpoint offered by this key
+    api_key_env: GOOGLE_API_KEY
+    max_output_tokens: 24000
+    verified: true
+    # Second model from the published study — the other calibration arm
+    # alongside gpt-5.5.
+    calibration_of: Gemini 3.1 Pro
+    group: closed_frontier
+
+  gemini-3.6-flash:
+    display_name: Gemini 3.6 Flash
+    provider: google
+    model_id: gemini-3.6-flash
+    api_key_env: GOOGLE_API_KEY
+    max_output_tokens: 24000
+    verified: true
+    group: closed_frontier
+
+  # ============================================================= open weights
+  # Fireworks serverless. Everything below was confirmed with a real completion.
+  inkling:
+    display_name: Inkling
+    provider: openai_compatible
+    model_id: thinkingmachines/inkling
+    base_url: https://inference.baseten.co/v1
+    api_key_env: INKLING_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    # Served by Baseten, not Fireworks -- the Fireworks catalogue lists an
+    # `inkling` entry that 404s on inference, which is a different thing.
+    # Reasoning is returned in a separate `reasoning_content` field, so the
+    # transcript carries only the user-facing answer.
+    # The vendor's sample code sends temperature/top_p/penalties; those are
+    # deliberately NOT set here -- the protocol requires vendor defaults.
+    verified: true                     # echoed thinkingmachines/inkling 2026-07-27
+    group: open_weights
+
+  glm-5.2:
+    display_name: GLM-5.2
+    provider: openai_compatible
+    model_id: accounts/fireworks/models/glm-5p2
+    base_url: https://api.fireworks.ai/inference/v1
+    api_key_env: FIREWORKS_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    verified: true
+    group: open_weights
+
+  deepseek-v4-pro:
+    display_name: DeepSeek V4 Pro
+    provider: openai_compatible
+    model_id: accounts/fireworks/models/deepseek-v4-pro
+    base_url: https://api.fireworks.ai/inference/v1
+    api_key_env: FIREWORKS_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    verified: true
+    group: open_weights
+
+  minimax-m3:
+    display_name: MiniMax M3
+    provider: openai_compatible
+    model_id: accounts/fireworks/models/minimax-m3
+    base_url: https://api.fireworks.ai/inference/v1
+    api_key_env: FIREWORKS_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    verified: true
+    group: open_weights
+
+  kimi-k3:
+    display_name: Kimi K3
+    provider: openai_compatible
+    model_id: accounts/fireworks/models/kimi-k3
+    base_url: https://api.fireworks.ai/inference/v1
+    api_key_env: FIREWORKS_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    # Appeared on Fireworks after the 2026-07-26 probe, which is why kimi-k2.6
+    # was configured as a stand-in. Reasoning is returned in a separate
+    # `reasoning_content` field, so `content` carries only the user-facing
+    # answer -- no thinking leaks into the transcript.
+    verified: true
+    group: open_weights
+
+  kimi-k2.6:
+    display_name: Kimi K2.6
+    provider: openai_compatible
+    model_id: accounts/fireworks/models/kimi-k2p6
+    base_url: https://api.fireworks.ai/inference/v1
+    api_key_env: FIREWORKS_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    verified: true
+    group: open_weights_extra          # superseded by kimi-k3 above
+
+  qwen-3.7-plus:
+    display_name: Qwen 3.7 Plus
+    provider: openai_compatible
+    model_id: accounts/fireworks/models/qwen3p7-plus
+    base_url: https://api.fireworks.ai/inference/v1
+    api_key_env: FIREWORKS_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    verified: true
+    substitute_for: Qwen 3.8 Max       # qwen3p7-max is catalogued but not deployed
+    group: open_weights
+
+  # Qwen's own endpoint (DashScope International) does deploy the -max tier that
+  # Fireworks only catalogues, so this is the model qwen-3.7-plus was standing in
+  # for rather than another substitute. Note the pinned dated snapshot: DashScope
+  # is the only vendor in this registry that exposes one, so this is the single
+  # run whose build cannot silently change under the alias.
+  qwen-3.7-max:
+    display_name: Qwen 3.7 Max
+    provider: openai_compatible
+    model_id: qwen3.7-max-2026-06-08
+    base_url: https://dashscope-intl.aliyuncs.com/compatible-mode/v1
+    api_key_env: DASHSCOPE_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 24000           # thinking model; ~1.5k reasoning tokens/turn
+    verified: true
+    group: open_weights
+
+  # ------------------------------------------------- additional open weights
+  glm-5.1:
+    display_name: GLM-5.1
+    provider: openai_compatible
+    model_id: accounts/fireworks/models/glm-5p1
+    base_url: https://api.fireworks.ai/inference/v1
+    api_key_env: FIREWORKS_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    verified: true
+    group: open_weights_extra
+
+  deepseek-v4-flash:
+    display_name: DeepSeek V4 Flash
+    provider: openai_compatible
+    model_id: accounts/fireworks/models/deepseek-v4-flash
+    base_url: https://api.fireworks.ai/inference/v1
+    api_key_env: FIREWORKS_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    verified: true
+    group: open_weights_extra
+
+  minimax-m2.7:
+    display_name: MiniMax M2.7
+    provider: openai_compatible
+    model_id: accounts/fireworks/models/minimax-m2p7
+    base_url: https://api.fireworks.ai/inference/v1
+    api_key_env: FIREWORKS_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    verified: true
+    group: open_weights_extra
+
+  gpt-oss-120b:
+    display_name: gpt-oss-120b
+    provider: openai_compatible
+    model_id: accounts/fireworks/models/gpt-oss-120b
+    base_url: https://api.fireworks.ai/inference/v1
+    api_key_env: FIREWORKS_API_KEY
+    token_param: max_tokens
+    max_output_tokens: 16000
+    verified: true
+    group: open_weights_extra
+
+# --------------------------------------------------------------------- Judges
+# Used by `score` and by the judge-validation study; never a benchmark subject.
+judges:
+  sonnet-5:
+    display_name: Claude Sonnet 5
+    provider: anthropic
+    model_id: claude-sonnet-5
+    api_key_env: ANTHROPIC_API_KEY
+    max_output_tokens: 8000
+    verified: true
+
+  opus-4.8:
+    display_name: Claude Opus 4.8
+    provider: anthropic
+    model_id: claude-opus-4-8
+    api_key_env: ANTHROPIC_API_KEY
+    max_output_tokens: 8000
+    verified: true
+
+  # Cross-vendor judge candidates. Same prompt v1, same verdict schema; only the
+  # vendor's schema-enforcement mechanism differs, so differences in agreement
+  # are attributable to the model rather than the instructions.
+  gpt-5.5-judge:
+    display_name: GPT-5.5 (judge)
+    provider: azure_openai
+    model_id: gpt-5.5
+    base_url: https://azure-ai.hms.edu
+    api_key_env: AZURE_OPENAI_API_KEY
+    api_version: 2025-03-01-preview
+    max_output_tokens: 8000
+    verified: true
+
+  gemini-3.6-flash-judge:
+    display_name: Gemini 3.6 Flash (judge)
+    provider: google
+    model_id: gemini-3.6-flash
+    api_key_env: GOOGLE_API_KEY
+    max_output_tokens: 8000
+    verified: true

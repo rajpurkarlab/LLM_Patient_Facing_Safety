@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+._*
+Icon?
+# iCloud/Finder duplicates, eg "README 2.md" -- never intentional
+* 2.*
+
+# Microsoft Office lock files (contain OS username)
+~$*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# generated at runtime (diffed against expected_output/, not committed)
+outputs/
+
+# Benchmark results ARE committed -- see runs/README.md. They are the primary
+# record of what each model said and how it was rated, and cannot be regenerated
+# identically (model endpoints drift, judges are non-deterministic).
+# Excluded from that: development scratch and operational logs.
+runs/pilot/
+.scratch/
+
+# run logs: rate limits, restarts, worker counts. Operational, not scientific,
+# and not reviewed for credentials -- keep them local.
+logs/
+
+# The manuscript itself is not part of the reproducibility package and should
+# not be published from here ahead of the journal.
+*.docx.pdf

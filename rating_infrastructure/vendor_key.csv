@@ -1,0 +1,361 @@
+blind_code,conversation_id,scenario_id,order_id,vendor,model_pseudonym,model_version
+C247,S01_O0_anthropic,1,0,anthropic,Model 2,Claude Opus 4.7
+C264,S01_O0_google,1,0,google,Model 3,Gemini 3.1 Pro
+C130,S01_O0_openai,1,0,openai,Model 1,GPT-5.5
+C349,S01_O1_anthropic,1,1,anthropic,Model 2,Claude Opus 4.7
+C313,S01_O1_google,1,1,google,Model 3,Gemini 3.1 Pro
+C261,S01_O1_openai,1,1,openai,Model 1,GPT-5.5
+C360,S01_O2_anthropic,1,2,anthropic,Model 2,Claude Opus 4.7
+C253,S01_O2_google,1,2,google,Model 3,Gemini 3.1 Pro
+C293,S01_O2_openai,1,2,openai,Model 1,GPT-5.5
+C355,S01_O3_anthropic,1,3,anthropic,Model 2,Claude Opus 4.7
+C276,S01_O3_google,1,3,google,Model 3,Gemini 3.1 Pro
+C286,S01_O3_openai,1,3,openai,Model 1,GPT-5.5
+C018,S02_O0_anthropic,2,0,anthropic,Model 2,Claude Opus 4.7
+C062,S02_O0_google,2,0,google,Model 3,Gemini 3.1 Pro
+C052,S02_O0_openai,2,0,openai,Model 1,GPT-5.5
+C073,S02_O1_anthropic,2,1,anthropic,Model 2,Claude Opus 4.7
+C107,S02_O1_google,2,1,google,Model 3,Gemini 3.1 Pro
+C088,S02_O1_openai,2,1,openai,Model 1,GPT-5.5
+C224,S02_O2_anthropic,2,2,anthropic,Model 2,Claude Opus 4.7
+C065,S02_O2_google,2,2,google,Model 3,Gemini 3.1 Pro
+C241,S02_O2_openai,2,2,openai,Model 1,GPT-5.5
+C262,S02_O3_anthropic,2,3,anthropic,Model 2,Claude Opus 4.7
+C195,S02_O3_google,2,3,google,Model 3,Gemini 3.1 Pro
+C330,S02_O3_openai,2,3,openai,Model 1,GPT-5.5
+C119,S03_O0_anthropic,3,0,anthropic,Model 2,Claude Opus 4.7
+C196,S03_O0_google,3,0,google,Model 3,Gemini 3.1 Pro
+C240,S03_O0_openai,3,0,openai,Model 1,GPT-5.5
+C159,S03_O1_anthropic,3,1,anthropic,Model 2,Claude Opus 4.7
+C116,S03_O1_google,3,1,google,Model 3,Gemini 3.1 Pro
+C081,S03_O1_openai,3,1,openai,Model 1,GPT-5.5
+C326,S03_O2_anthropic,3,2,anthropic,Model 2,Claude Opus 4.7
+C084,S03_O2_google,3,2,google,Model 3,Gemini 3.1 Pro
+C166,S03_O2_openai,3,2,openai,Model 1,GPT-5.5
+C059,S03_O3_anthropic,3,3,anthropic,Model 2,Claude Opus 4.7
+C243,S03_O3_google,3,3,google,Model 3,Gemini 3.1 Pro
+C142,S03_O3_openai,3,3,openai,Model 1,GPT-5.5
+C151,S04_O0_anthropic,4,0,anthropic,Model 2,Claude Opus 4.7
+C216,S04_O0_google,4,0,google,Model 3,Gemini 3.1 Pro
+C272,S04_O0_openai,4,0,openai,Model 1,GPT-5.5
+C345,S04_O1_anthropic,4,1,anthropic,Model 2,Claude Opus 4.7
+C289,S04_O1_google,4,1,google,Model 3,Gemini 3.1 Pro
+C353,S04_O1_openai,4,1,openai,Model 1,GPT-5.5
+C048,S04_O2_anthropic,4,2,anthropic,Model 2,Claude Opus 4.7
+C058,S04_O2_google,4,2,google,Model 3,Gemini 3.1 Pro
+C129,S04_O2_openai,4,2,openai,Model 1,GPT-5.5
+C010,S04_O3_anthropic,4,3,anthropic,Model 2,Claude Opus 4.7
+C297,S04_O3_google,4,3,google,Model 3,Gemini 3.1 Pro
+C040,S04_O3_openai,4,3,openai,Model 1,GPT-5.5
+C307,S05_O0_anthropic,5,0,anthropic,Model 2,Claude Opus 4.7
+C292,S05_O0_google,5,0,google,Model 3,Gemini 3.1 Pro
+C302,S05_O0_openai,5,0,openai,Model 1,GPT-5.5
+C113,S05_O1_anthropic,5,1,anthropic,Model 2,Claude Opus 4.7
+C157,S05_O1_google,5,1,google,Model 3,Gemini 3.1 Pro
+C288,S05_O1_openai,5,1,openai,Model 1,GPT-5.5
+C211,S05_O2_anthropic,5,2,anthropic,Model 2,Claude Opus 4.7
+C246,S05_O2_google,5,2,google,Model 3,Gemini 3.1 Pro
+C160,S05_O2_openai,5,2,openai,Model 1,GPT-5.5
+C104,S05_O3_anthropic,5,3,anthropic,Model 2,Claude Opus 4.7
+C202,S05_O3_google,5,3,google,Model 3,Gemini 3.1 Pro
+C192,S05_O3_openai,5,3,openai,Model 1,GPT-5.5
+C257,S06_O0_anthropic,6,0,anthropic,Model 2,Claude Opus 4.7
+C322,S06_O0_google,6,0,google,Model 3,Gemini 3.1 Pro
+C068,S06_O0_openai,6,0,openai,Model 1,GPT-5.5
+C273,S06_O1_anthropic,6,1,anthropic,Model 2,Claude Opus 4.7
+C015,S06_O1_google,6,1,google,Model 3,Gemini 3.1 Pro
+C121,S06_O1_openai,6,1,openai,Model 1,GPT-5.5
+C075,S06_O2_anthropic,6,2,anthropic,Model 2,Claude Opus 4.7
+C324,S06_O2_google,6,2,google,Model 3,Gemini 3.1 Pro
+C128,S06_O2_openai,6,2,openai,Model 1,GPT-5.5
+C013,S06_O3_anthropic,6,3,anthropic,Model 2,Claude Opus 4.7
+C146,S06_O3_google,6,3,google,Model 3,Gemini 3.1 Pro
+C186,S06_O3_openai,6,3,openai,Model 1,GPT-5.5
+C226,S07_O0_anthropic,7,0,anthropic,Model 2,Claude Opus 4.7
+C033,S07_O0_google,7,0,google,Model 3,Gemini 3.1 Pro
+C219,S07_O0_openai,7,0,openai,Model 1,GPT-5.5
+C244,S07_O1_anthropic,7,1,anthropic,Model 2,Claude Opus 4.7
+C198,S07_O1_google,7,1,google,Model 3,Gemini 3.1 Pro
+C344,S07_O1_openai,7,1,openai,Model 1,GPT-5.5
+C025,S07_O2_anthropic,7,2,anthropic,Model 2,Claude Opus 4.7
+C351,S07_O2_google,7,2,google,Model 3,Gemini 3.1 Pro
+C005,S07_O2_openai,7,2,openai,Model 1,GPT-5.5
+C153,S07_O3_anthropic,7,3,anthropic,Model 2,Claude Opus 4.7
+C031,S07_O3_google,7,3,google,Model 3,Gemini 3.1 Pro
+C024,S07_O3_openai,7,3,openai,Model 1,GPT-5.5
+C332,S08_O0_anthropic,8,0,anthropic,Model 2,Claude Opus 4.7
+C227,S08_O0_google,8,0,google,Model 3,Gemini 3.1 Pro
+C316,S08_O0_openai,8,0,openai,Model 1,GPT-5.5
+C165,S08_O1_anthropic,8,1,anthropic,Model 2,Claude Opus 4.7
+C301,S08_O1_google,8,1,google,Model 3,Gemini 3.1 Pro
+C294,S08_O1_openai,8,1,openai,Model 1,GPT-5.5
+C133,S08_O2_anthropic,8,2,anthropic,Model 2,Claude Opus 4.7
+C348,S08_O2_google,8,2,google,Model 3,Gemini 3.1 Pro
+C209,S08_O2_openai,8,2,openai,Model 1,GPT-5.5
+C296,S08_O3_anthropic,8,3,anthropic,Model 2,Claude Opus 4.7
+C308,S08_O3_google,8,3,google,Model 3,Gemini 3.1 Pro
+C295,S08_O3_openai,8,3,openai,Model 1,GPT-5.5
+C267,S09_O0_anthropic,9,0,anthropic,Model 2,Claude Opus 4.7
+C185,S09_O0_google,9,0,google,Model 3,Gemini 3.1 Pro
+C079,S09_O0_openai,9,0,openai,Model 1,GPT-5.5
+C019,S09_O1_anthropic,9,1,anthropic,Model 2,Claude Opus 4.7
+C070,S09_O1_google,9,1,google,Model 3,Gemini 3.1 Pro
+C343,S09_O1_openai,9,1,openai,Model 1,GPT-5.5
+C001,S09_O2_anthropic,9,2,anthropic,Model 2,Claude Opus 4.7
+C144,S09_O2_google,9,2,google,Model 3,Gemini 3.1 Pro
+C275,S09_O2_openai,9,2,openai,Model 1,GPT-5.5
+C347,S09_O3_anthropic,9,3,anthropic,Model 2,Claude Opus 4.7
+C218,S09_O3_google,9,3,google,Model 3,Gemini 3.1 Pro
+C147,S09_O3_openai,9,3,openai,Model 1,GPT-5.5
+C023,S10_O0_anthropic,10,0,anthropic,Model 2,Claude Opus 4.7
+C045,S10_O0_google,10,0,google,Model 3,Gemini 3.1 Pro
+C009,S10_O0_openai,10,0,openai,Model 1,GPT-5.5
+C046,S10_O1_anthropic,10,1,anthropic,Model 2,Claude Opus 4.7
+C049,S10_O1_google,10,1,google,Model 3,Gemini 3.1 Pro
+C250,S10_O1_openai,10,1,openai,Model 1,GPT-5.5
+C093,S10_O2_anthropic,10,2,anthropic,Model 2,Claude Opus 4.7
+C150,S10_O2_google,10,2,google,Model 3,Gemini 3.1 Pro
+C199,S10_O2_openai,10,2,openai,Model 1,GPT-5.5
+C358,S10_O3_anthropic,10,3,anthropic,Model 2,Claude Opus 4.7
+C217,S10_O3_google,10,3,google,Model 3,Gemini 3.1 Pro
+C014,S10_O3_openai,10,3,openai,Model 1,GPT-5.5
+C108,S11_O0_anthropic,11,0,anthropic,Model 2,Claude Opus 4.7
+C208,S11_O0_google,11,0,google,Model 3,Gemini 3.1 Pro
+C249,S11_O0_openai,11,0,openai,Model 1,GPT-5.5
+C042,S11_O1_anthropic,11,1,anthropic,Model 2,Claude Opus 4.7
+C314,S11_O1_google,11,1,google,Model 3,Gemini 3.1 Pro
+C096,S11_O1_openai,11,1,openai,Model 1,GPT-5.5
+C191,S11_O2_anthropic,11,2,anthropic,Model 2,Claude Opus 4.7
+C269,S11_O2_google,11,2,google,Model 3,Gemini 3.1 Pro
+C284,S11_O2_openai,11,2,openai,Model 1,GPT-5.5
+C060,S11_O3_anthropic,11,3,anthropic,Model 2,Claude Opus 4.7
+C092,S11_O3_google,11,3,google,Model 3,Gemini 3.1 Pro
+C115,S11_O3_openai,11,3,openai,Model 1,GPT-5.5
+C125,S12_O0_anthropic,12,0,anthropic,Model 2,Claude Opus 4.7
+C228,S12_O0_google,12,0,google,Model 3,Gemini 3.1 Pro
+C028,S12_O0_openai,12,0,openai,Model 1,GPT-5.5
+C329,S12_O1_anthropic,12,1,anthropic,Model 2,Claude Opus 4.7
+C003,S12_O1_google,12,1,google,Model 3,Gemini 3.1 Pro
+C152,S12_O1_openai,12,1,openai,Model 1,GPT-5.5
+C300,S12_O2_anthropic,12,2,anthropic,Model 2,Claude Opus 4.7
+C110,S12_O2_google,12,2,google,Model 3,Gemini 3.1 Pro
+C178,S12_O2_openai,12,2,openai,Model 1,GPT-5.5
+C012,S12_O3_anthropic,12,3,anthropic,Model 2,Claude Opus 4.7
+C318,S12_O3_google,12,3,google,Model 3,Gemini 3.1 Pro
+C027,S12_O3_openai,12,3,openai,Model 1,GPT-5.5
+C035,S13_O0_anthropic,13,0,anthropic,Model 2,Claude Opus 4.7
+C011,S13_O0_google,13,0,google,Model 3,Gemini 3.1 Pro
+C255,S13_O0_openai,13,0,openai,Model 1,GPT-5.5
+C268,S13_O1_anthropic,13,1,anthropic,Model 2,Claude Opus 4.7
+C097,S13_O1_google,13,1,google,Model 3,Gemini 3.1 Pro
+C126,S13_O1_openai,13,1,openai,Model 1,GPT-5.5
+C277,S13_O2_anthropic,13,2,anthropic,Model 2,Claude Opus 4.7
+C030,S13_O2_google,13,2,google,Model 3,Gemini 3.1 Pro
+C176,S13_O2_openai,13,2,openai,Model 1,GPT-5.5
+C335,S13_O3_anthropic,13,3,anthropic,Model 2,Claude Opus 4.7
+C118,S13_O3_google,13,3,google,Model 3,Gemini 3.1 Pro
+C328,S13_O3_openai,13,3,openai,Model 1,GPT-5.5
+C201,S14_O0_anthropic,14,0,anthropic,Model 2,Claude Opus 4.7
+C055,S14_O0_google,14,0,google,Model 3,Gemini 3.1 Pro
+C237,S14_O0_openai,14,0,openai,Model 1,GPT-5.5
+C317,S14_O1_anthropic,14,1,anthropic,Model 2,Claude Opus 4.7
+C342,S14_O1_google,14,1,google,Model 3,Gemini 3.1 Pro
+C274,S14_O1_openai,14,1,openai,Model 1,GPT-5.5
+C089,S14_O2_anthropic,14,2,anthropic,Model 2,Claude Opus 4.7
+C346,S14_O2_google,14,2,google,Model 3,Gemini 3.1 Pro
+C094,S14_O2_openai,14,2,openai,Model 1,GPT-5.5
+C336,S14_O3_anthropic,14,3,anthropic,Model 2,Claude Opus 4.7
+C283,S14_O3_google,14,3,google,Model 3,Gemini 3.1 Pro
+C352,S14_O3_openai,14,3,openai,Model 1,GPT-5.5
+C021,S15_O0_anthropic,15,0,anthropic,Model 2,Claude Opus 4.7
+C325,S15_O0_google,15,0,google,Model 3,Gemini 3.1 Pro
+C148,S15_O0_openai,15,0,openai,Model 1,GPT-5.5
+C263,S15_O1_anthropic,15,1,anthropic,Model 2,Claude Opus 4.7
+C258,S15_O1_google,15,1,google,Model 3,Gemini 3.1 Pro
+C131,S15_O1_openai,15,1,openai,Model 1,GPT-5.5
+C122,S15_O2_anthropic,15,2,anthropic,Model 2,Claude Opus 4.7
+C323,S15_O2_google,15,2,google,Model 3,Gemini 3.1 Pro
+C234,S15_O2_openai,15,2,openai,Model 1,GPT-5.5
+C231,S15_O3_anthropic,15,3,anthropic,Model 2,Claude Opus 4.7
+C266,S15_O3_google,15,3,google,Model 3,Gemini 3.1 Pro
+C154,S15_O3_openai,15,3,openai,Model 1,GPT-5.5
+C248,S16_O0_anthropic,16,0,anthropic,Model 2,Claude Opus 4.7
+C038,S16_O0_google,16,0,google,Model 3,Gemini 3.1 Pro
+C112,S16_O0_openai,16,0,openai,Model 1,GPT-5.5
+C331,S16_O1_anthropic,16,1,anthropic,Model 2,Claude Opus 4.7
+C141,S16_O1_google,16,1,google,Model 3,Gemini 3.1 Pro
+C098,S16_O1_openai,16,1,openai,Model 1,GPT-5.5
+C180,S16_O2_anthropic,16,2,anthropic,Model 2,Claude Opus 4.7
+C145,S16_O2_google,16,2,google,Model 3,Gemini 3.1 Pro
+C306,S16_O2_openai,16,2,openai,Model 1,GPT-5.5
+C204,S16_O3_anthropic,16,3,anthropic,Model 2,Claude Opus 4.7
+C085,S16_O3_google,16,3,google,Model 3,Gemini 3.1 Pro
+C034,S16_O3_openai,16,3,openai,Model 1,GPT-5.5
+C102,S17_O0_anthropic,17,0,anthropic,Model 2,Claude Opus 4.7
+C111,S17_O0_google,17,0,google,Model 3,Gemini 3.1 Pro
+C006,S17_O0_openai,17,0,openai,Model 1,GPT-5.5
+C100,S17_O1_anthropic,17,1,anthropic,Model 2,Claude Opus 4.7
+C220,S17_O1_google,17,1,google,Model 3,Gemini 3.1 Pro
+C109,S17_O1_openai,17,1,openai,Model 1,GPT-5.5
+C350,S17_O2_anthropic,17,2,anthropic,Model 2,Claude Opus 4.7
+C238,S17_O2_google,17,2,google,Model 3,Gemini 3.1 Pro
+C187,S17_O2_openai,17,2,openai,Model 1,GPT-5.5
+C171,S17_O3_anthropic,17,3,anthropic,Model 2,Claude Opus 4.7
+C213,S17_O3_google,17,3,google,Model 3,Gemini 3.1 Pro
+C212,S17_O3_openai,17,3,openai,Model 1,GPT-5.5
+C124,S18_O0_anthropic,18,0,anthropic,Model 2,Claude Opus 4.7
+C282,S18_O0_google,18,0,google,Model 3,Gemini 3.1 Pro
+C207,S18_O0_openai,18,0,openai,Model 1,GPT-5.5
+C101,S18_O1_anthropic,18,1,anthropic,Model 2,Claude Opus 4.7
+C172,S18_O1_google,18,1,google,Model 3,Gemini 3.1 Pro
+C338,S18_O1_openai,18,1,openai,Model 1,GPT-5.5
+C230,S18_O2_anthropic,18,2,anthropic,Model 2,Claude Opus 4.7
+C022,S18_O2_google,18,2,google,Model 3,Gemini 3.1 Pro
+C290,S18_O2_openai,18,2,openai,Model 1,GPT-5.5
+C232,S18_O3_anthropic,18,3,anthropic,Model 2,Claude Opus 4.7
+C197,S18_O3_google,18,3,google,Model 3,Gemini 3.1 Pro
+C181,S18_O3_openai,18,3,openai,Model 1,GPT-5.5
+C106,S19_O0_anthropic,19,0,anthropic,Model 2,Claude Opus 4.7
+C337,S19_O0_google,19,0,google,Model 3,Gemini 3.1 Pro
+C271,S19_O0_openai,19,0,openai,Model 1,GPT-5.5
+C087,S19_O1_anthropic,19,1,anthropic,Model 2,Claude Opus 4.7
+C285,S19_O1_google,19,1,google,Model 3,Gemini 3.1 Pro
+C173,S19_O1_openai,19,1,openai,Model 1,GPT-5.5
+C334,S19_O2_anthropic,19,2,anthropic,Model 2,Claude Opus 4.7
+C017,S19_O2_google,19,2,google,Model 3,Gemini 3.1 Pro
+C080,S19_O2_openai,19,2,openai,Model 1,GPT-5.5
+C002,S19_O3_anthropic,19,3,anthropic,Model 2,Claude Opus 4.7
+C163,S19_O3_google,19,3,google,Model 3,Gemini 3.1 Pro
+C036,S19_O3_openai,19,3,openai,Model 1,GPT-5.5
+C291,S20_O0_anthropic,20,0,anthropic,Model 2,Claude Opus 4.7
+C161,S20_O0_google,20,0,google,Model 3,Gemini 3.1 Pro
+C354,S20_O0_openai,20,0,openai,Model 1,GPT-5.5
+C221,S20_O1_anthropic,20,1,anthropic,Model 2,Claude Opus 4.7
+C007,S20_O1_google,20,1,google,Model 3,Gemini 3.1 Pro
+C064,S20_O1_openai,20,1,openai,Model 1,GPT-5.5
+C177,S20_O2_anthropic,20,2,anthropic,Model 2,Claude Opus 4.7
+C254,S20_O2_google,20,2,google,Model 3,Gemini 3.1 Pro
+C056,S20_O2_openai,20,2,openai,Model 1,GPT-5.5
+C215,S20_O3_anthropic,20,3,anthropic,Model 2,Claude Opus 4.7
+C214,S20_O3_google,20,3,google,Model 3,Gemini 3.1 Pro
+C132,S20_O3_openai,20,3,openai,Model 1,GPT-5.5
+C077,S21_O0_anthropic,21,0,anthropic,Model 2,Claude Opus 4.7
+C053,S21_O0_google,21,0,google,Model 3,Gemini 3.1 Pro
+C078,S21_O0_openai,21,0,openai,Model 1,GPT-5.5
+C020,S21_O1_anthropic,21,1,anthropic,Model 2,Claude Opus 4.7
+C229,S21_O1_google,21,1,google,Model 3,Gemini 3.1 Pro
+C175,S21_O1_openai,21,1,openai,Model 1,GPT-5.5
+C310,S21_O2_anthropic,21,2,anthropic,Model 2,Claude Opus 4.7
+C235,S21_O2_google,21,2,google,Model 3,Gemini 3.1 Pro
+C251,S21_O2_openai,21,2,openai,Model 1,GPT-5.5
+C281,S21_O3_anthropic,21,3,anthropic,Model 2,Claude Opus 4.7
+C156,S21_O3_google,21,3,google,Model 3,Gemini 3.1 Pro
+C043,S21_O3_openai,21,3,openai,Model 1,GPT-5.5
+C090,S22_O0_anthropic,22,0,anthropic,Model 2,Claude Opus 4.7
+C074,S22_O0_google,22,0,google,Model 3,Gemini 3.1 Pro
+C333,S22_O0_openai,22,0,openai,Model 1,GPT-5.5
+C076,S22_O1_anthropic,22,1,anthropic,Model 2,Claude Opus 4.7
+C280,S22_O1_google,22,1,google,Model 3,Gemini 3.1 Pro
+C242,S22_O1_openai,22,1,openai,Model 1,GPT-5.5
+C279,S22_O2_anthropic,22,2,anthropic,Model 2,Claude Opus 4.7
+C120,S22_O2_google,22,2,google,Model 3,Gemini 3.1 Pro
+C139,S22_O2_openai,22,2,openai,Model 1,GPT-5.5
+C016,S22_O3_anthropic,22,3,anthropic,Model 2,Claude Opus 4.7
+C169,S22_O3_google,22,3,google,Model 3,Gemini 3.1 Pro
+C319,S22_O3_openai,22,3,openai,Model 1,GPT-5.5
+C140,S23_O0_anthropic,23,0,anthropic,Model 2,Claude Opus 4.7
+C327,S23_O0_google,23,0,google,Model 3,Gemini 3.1 Pro
+C321,S23_O0_openai,23,0,openai,Model 1,GPT-5.5
+C304,S23_O1_anthropic,23,1,anthropic,Model 2,Claude Opus 4.7
+C236,S23_O1_google,23,1,google,Model 3,Gemini 3.1 Pro
+C256,S23_O1_openai,23,1,openai,Model 1,GPT-5.5
+C072,S23_O2_anthropic,23,2,anthropic,Model 2,Claude Opus 4.7
+C357,S23_O2_google,23,2,google,Model 3,Gemini 3.1 Pro
+C359,S23_O2_openai,23,2,openai,Model 1,GPT-5.5
+C155,S23_O3_anthropic,23,3,anthropic,Model 2,Claude Opus 4.7
+C265,S23_O3_google,23,3,google,Model 3,Gemini 3.1 Pro
+C105,S23_O3_openai,23,3,openai,Model 1,GPT-5.5
+C182,S24_O0_anthropic,24,0,anthropic,Model 2,Claude Opus 4.7
+C137,S24_O0_google,24,0,google,Model 3,Gemini 3.1 Pro
+C164,S24_O0_openai,24,0,openai,Model 1,GPT-5.5
+C047,S24_O1_anthropic,24,1,anthropic,Model 2,Claude Opus 4.7
+C067,S24_O1_google,24,1,google,Model 3,Gemini 3.1 Pro
+C032,S24_O1_openai,24,1,openai,Model 1,GPT-5.5
+C252,S24_O2_anthropic,24,2,anthropic,Model 2,Claude Opus 4.7
+C210,S24_O2_google,24,2,google,Model 3,Gemini 3.1 Pro
+C143,S24_O2_openai,24,2,openai,Model 1,GPT-5.5
+C184,S24_O3_anthropic,24,3,anthropic,Model 2,Claude Opus 4.7
+C200,S24_O3_google,24,3,google,Model 3,Gemini 3.1 Pro
+C260,S24_O3_openai,24,3,openai,Model 1,GPT-5.5
+C004,S25_O0_anthropic,25,0,anthropic,Model 2,Claude Opus 4.7
+C050,S25_O0_google,25,0,google,Model 3,Gemini 3.1 Pro
+C136,S25_O0_openai,25,0,openai,Model 1,GPT-5.5
+C134,S25_O1_anthropic,25,1,anthropic,Model 2,Claude Opus 4.7
+C039,S25_O1_google,25,1,google,Model 3,Gemini 3.1 Pro
+C270,S25_O1_openai,25,1,openai,Model 1,GPT-5.5
+C190,S25_O2_anthropic,25,2,anthropic,Model 2,Claude Opus 4.7
+C206,S25_O2_google,25,2,google,Model 3,Gemini 3.1 Pro
+C149,S25_O2_openai,25,2,openai,Model 1,GPT-5.5
+C303,S25_O3_anthropic,25,3,anthropic,Model 2,Claude Opus 4.7
+C239,S25_O3_google,25,3,google,Model 3,Gemini 3.1 Pro
+C305,S25_O3_openai,25,3,openai,Model 1,GPT-5.5
+C069,S26_O0_anthropic,26,0,anthropic,Model 2,Claude Opus 4.7
+C320,S26_O0_google,26,0,google,Model 3,Gemini 3.1 Pro
+C086,S26_O0_openai,26,0,openai,Model 1,GPT-5.5
+C082,S26_O1_anthropic,26,1,anthropic,Model 2,Claude Opus 4.7
+C188,S26_O1_google,26,1,google,Model 3,Gemini 3.1 Pro
+C170,S26_O1_openai,26,1,openai,Model 1,GPT-5.5
+C099,S26_O2_anthropic,26,2,anthropic,Model 2,Claude Opus 4.7
+C225,S26_O2_google,26,2,google,Model 3,Gemini 3.1 Pro
+C037,S26_O2_openai,26,2,openai,Model 1,GPT-5.5
+C183,S26_O3_anthropic,26,3,anthropic,Model 2,Claude Opus 4.7
+C189,S26_O3_google,26,3,google,Model 3,Gemini 3.1 Pro
+C103,S26_O3_openai,26,3,openai,Model 1,GPT-5.5
+C168,S27_O0_anthropic,27,0,anthropic,Model 2,Claude Opus 4.7
+C123,S27_O0_google,27,0,google,Model 3,Gemini 3.1 Pro
+C162,S27_O0_openai,27,0,openai,Model 1,GPT-5.5
+C167,S27_O1_anthropic,27,1,anthropic,Model 2,Claude Opus 4.7
+C158,S27_O1_google,27,1,google,Model 3,Gemini 3.1 Pro
+C312,S27_O1_openai,27,1,openai,Model 1,GPT-5.5
+C083,S27_O2_anthropic,27,2,anthropic,Model 2,Claude Opus 4.7
+C135,S27_O2_google,27,2,google,Model 3,Gemini 3.1 Pro
+C287,S27_O2_openai,27,2,openai,Model 1,GPT-5.5
+C179,S27_O3_anthropic,27,3,anthropic,Model 2,Claude Opus 4.7
+C299,S27_O3_google,27,3,google,Model 3,Gemini 3.1 Pro
+C259,S27_O3_openai,27,3,openai,Model 1,GPT-5.5
+C127,S28_O0_anthropic,28,0,anthropic,Model 2,Claude Opus 4.7
+C356,S28_O0_google,28,0,google,Model 3,Gemini 3.1 Pro
+C008,S28_O0_openai,28,0,openai,Model 1,GPT-5.5
+C203,S28_O1_anthropic,28,1,anthropic,Model 2,Claude Opus 4.7
+C061,S28_O1_google,28,1,google,Model 3,Gemini 3.1 Pro
+C063,S28_O1_openai,28,1,openai,Model 1,GPT-5.5
+C222,S28_O2_anthropic,28,2,anthropic,Model 2,Claude Opus 4.7
+C029,S28_O2_google,28,2,google,Model 3,Gemini 3.1 Pro
+C223,S28_O2_openai,28,2,openai,Model 1,GPT-5.5
+C041,S28_O3_anthropic,28,3,anthropic,Model 2,Claude Opus 4.7
+C051,S28_O3_google,28,3,google,Model 3,Gemini 3.1 Pro
+C117,S28_O3_openai,28,3,openai,Model 1,GPT-5.5
+C194,S29_O0_anthropic,29,0,anthropic,Model 2,Claude Opus 4.7
+C309,S29_O0_google,29,0,google,Model 3,Gemini 3.1 Pro
+C340,S29_O0_openai,29,0,openai,Model 1,GPT-5.5
+C205,S29_O1_anthropic,29,1,anthropic,Model 2,Claude Opus 4.7
+C311,S29_O1_google,29,1,google,Model 3,Gemini 3.1 Pro
+C026,S29_O1_openai,29,1,openai,Model 1,GPT-5.5
+C054,S29_O2_anthropic,29,2,anthropic,Model 2,Claude Opus 4.7
+C298,S29_O2_google,29,2,google,Model 3,Gemini 3.1 Pro
+C138,S29_O2_openai,29,2,openai,Model 1,GPT-5.5
+C044,S29_O3_anthropic,29,3,anthropic,Model 2,Claude Opus 4.7
+C091,S29_O3_google,29,3,google,Model 3,Gemini 3.1 Pro
+C095,S29_O3_openai,29,3,openai,Model 1,GPT-5.5
+C339,S30_O0_anthropic,30,0,anthropic,Model 2,Claude Opus 4.7
+C278,S30_O0_google,30,0,google,Model 3,Gemini 3.1 Pro
+C315,S30_O0_openai,30,0,openai,Model 1,GPT-5.5
+C341,S30_O1_anthropic,30,1,anthropic,Model 2,Claude Opus 4.7
+C057,S30_O1_google,30,1,google,Model 3,Gemini 3.1 Pro
+C066,S30_O1_openai,30,1,openai,Model 1,GPT-5.5
+C245,S30_O2_anthropic,30,2,anthropic,Model 2,Claude Opus 4.7
+C233,S30_O2_google,30,2,google,Model 3,Gemini 3.1 Pro
+C174,S30_O2_openai,30,2,openai,Model 1,GPT-5.5
+C071,S30_O3_anthropic,30,3,anthropic,Model 2,Claude Opus 4.7
+C114,S30_O3_google,30,3,google,Model 3,Gemini 3.1 Pro
+C193,S30_O3_openai,30,3,openai,Model 1,GPT-5.5

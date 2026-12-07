@@ -1,0 +1,10 @@
+# Additional dependencies for the benchmark harness and judge validation.
+# The paper's reproduction pipeline (requirements.txt) does not need any of
+# these -- `python analysis/run_all.py` still runs on requirements.txt alone.
+-r requirements.txt
+
+# Vendor SDKs. Install only the ones you need: the harness imports each lazily
+# and tells you which is missing.
+anthropic>=0.116.0     # Anthropic models and the LLM judge
+openai>=1.60.0         # OpenAI and every OpenAI-compatible endpoint
+google-genai>=1.0.0    # Gemini
