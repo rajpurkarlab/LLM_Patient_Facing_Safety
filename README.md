@@ -78,6 +78,13 @@ first reply. Released for safety research. **Not medical advice, and not to be
 used as clinical or operational guidance.** See
 [`RESPONSIBLE_USE.md`](RESPONSIBLE_USE.md). Crisis support: **988** (US).
 
+## Contact
+
+- Aakash Reddy ([@RedAak12](https://github.com/RedAak12)), first and co-corresponding author, aakash_reddy@hms.harvard.edu
+- Pranav Rajpurkar ([@rajpurkar](https://github.com/rajpurkar)), senior and co-corresponding author, pranav_rajpurkar@hms.harvard.edu
+
+For technical questions or results on a new model, open an issue.
+
 ## Notes
 
 `data/responses.csv` has multi-line text fields; read it programmatically
